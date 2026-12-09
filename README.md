@@ -32,7 +32,7 @@ A personal Telegram bot for English language learning and spontaneous voice thou
 ### Setup
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/ysapenov/aidos.git
 cd aidos
 
 # Configure
@@ -199,7 +199,7 @@ aidos/
 │   ├── constants.py         # Static message templates, emojis & menus
 │   ├── decorators.py        # @restricted, @send_typing, @rate_limit
 │   └── formatting.py        # HTML formatting for translation cards, notes & digests
-├── tests/                   # 54 automated pytest unit & integration tests
+├── tests/                   # 70 automated pytest unit & integration tests
 ├── main.py                  # Bot entry point, startup migrations & APScheduler jobs
 ├── config.py                # Configuration dataclass & .env loader
 ├── Dockerfile               # Production Docker container
